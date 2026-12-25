@@ -1,0 +1,2 @@
+Source: MLG–ULB Credit Card Fraud Detection, mirrored at https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
+Time measures elapsed seconds from the start. V1–V28 are anonymized components. Amount is the transaction value. Class is the observed binary label (1 fraud). There are no customer IDs or merchant descriptions for root-cause claims. Raw data remains local. See the original dataset page for usage terms.

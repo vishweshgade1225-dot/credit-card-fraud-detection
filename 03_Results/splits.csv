@@ -1,0 +1,4 @@
+split,rows,frauds,exact_repeats
+train,144786,281,550
+validation,47445,96,153
+test,92576,115,378

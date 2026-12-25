@@ -1,0 +1,2 @@
+# Fraud operations brief
+The simulation assumes five manual reviews after each complete elapsed hour. Compare review efficiency and coverage with an amount-only queue. Keep scoring independent of labels. Deliver the confusion counts and an alternative staffing scenario. No automated declines or outreach. Acceptance requires chronological partitions, independent ranking checks and agreement between SQL totals and the report.
